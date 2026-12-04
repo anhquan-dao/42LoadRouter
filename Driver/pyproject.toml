@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "42loadrouter-cp2112"
+version = "0.1.0"
+description = "42LoadRouter drivers: CP2112 master, PCA9554 slave and blocking calling-thread SW ping"
+requires-python = ">=3.10"
+dependencies = ["hidapi>=0.14"]
+
+[project.scripts]
+loadrouter = "loadrouter.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
